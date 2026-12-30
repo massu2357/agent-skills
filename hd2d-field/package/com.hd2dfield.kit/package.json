@@ -1,0 +1,18 @@
+{
+  "name": "com.hd2dfield.kit",
+  "version": "0.3.0",
+  "displayName": "HD2D Kit",
+  "description": "Base for HD-2D fields in Unity URP: pixel art on upright quads (32 px = 1 m), a camera that looks down, shaders for ground, cliffs, water, buildings and shafts of light, time of day, people and creatures, a window through roofs, shadow range, and parts for streams, plants and rock. The menu HD2D Kit builds a sample field.",
+  "license": "MIT",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "17.0.0",
+    "com.unity.inputsystem": "1.7.0"
+  },
+  "keywords": [
+    "HD-2D",
+    "pixel art",
+    "URP",
+    "billboard"
+  ]
+}

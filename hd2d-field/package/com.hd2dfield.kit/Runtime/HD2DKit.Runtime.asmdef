@@ -1,0 +1,6 @@
+{
+  "name": "HD2DKit.Runtime",
+  "rootNamespace": "HD2DKit",
+  "references": ["Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime", "Unity.InputSystem"],
+  "autoReferenced": true
+}

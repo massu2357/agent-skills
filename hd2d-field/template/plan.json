@@ -1,0 +1,38 @@
+{
+ "title":"Sample Woods",
+ "bounds":[-75, -80, 105, 95],
+ "start":[0, -5],
+ "hearth":[0, 0],
+ "kinds":[
+  {"name": "Camp", "ground": "camp", "grass": 1, "flowers": 0.35, "stained": 0.05, "trees": 0.35, "boulders": 0.3, "litter": 0.2},
+  {"name": "Trail", "ground": "path", "grass": 1, "flowers": 0.25, "stained": 0.1, "trees": 0.75, "boulders": 0.5, "litter": 0.6, "grassColour": [0.26, 0.42, 0.3]},
+  {"name": "Meadow", "ground": "grass", "grass": 0.85, "flowers": 0.7, "stained": 0.0, "trees": 0.4, "boulders": 0.3, "litter": 0.1, "grassColour": [0.24, 0.52, 0.42], "flowerColour": [0.75, 0.88, 1.15]},
+  {"name": "Vale", "ground": "rock", "grass": 0.8, "flowers": 0.15, "stained": 1.0, "trees": 0.0, "boulders": 0.8, "litter": 0.5, "grassColour": [0.36, 0.3, 0.34]},
+  {"name": "Field", "ground": "path", "grass": 0.8, "flowers": 0.35, "stained": 0.55, "trees": 0.5, "boulders": 0.6, "litter": 0.7, "grassColour": [0.36, 0.36, 0.27], "flowerColour": [1.0, 0.9, 0.8]}
+ ],
+ "ways":[
+  {"kind": "Camp", "from": [-7, 0], "to": [7, 0], "half": [13, 13], "height": [0.42, 0.42]},
+  {"kind": "Trail", "from": [-14, 4], "to": [-34, 26], "half": [5.6, 5.4], "height": [0.42, 0.6]},
+  {"kind": "Meadow", "from": [-36, 52], "to": [-26, 52], "half": [18, 18], "height": [0.7, 0.7]},
+  {"kind": "Trail", "from": [-34, 26], "to": [-32, 38], "half": [5.4, 6.2], "height": [0.6, 0.7]},
+  {"kind": "Trail", "from": [-14, 56], "to": [20, 54], "half": [6, 5.6], "height": [0.7, 0.9]},
+  {"kind": "Vale", "from": [20, 54], "to": [42, 44], "half": [5.6, 6.4], "height": [0.9, 1.2]},
+  {"kind": "Vale", "from": [56, 32], "to": [66, 32], "half": [18, 18], "height": [1.4, 1.4]},
+  {"kind": "Vale", "from": [56, 18], "to": [42, 2], "half": [6.4, 5.6], "height": [1.3, 0.7]},
+  {"kind": "Trail", "from": [42, 2], "to": [16, -3], "half": [5.6, 5.6], "height": [0.7, 0.42]},
+  {"kind": "Trail", "from": [0, -10], "to": [0, -30], "half": [5.8, 6], "height": [0.42, 0.4]},
+  {"kind": "Field", "from": [-4, -46], "to": [8, -46], "half": [16.5, 16.5], "height": [0.4, 0.4]},
+  {"kind": "Trail", "from": [20, -42], "to": [46, -24], "half": [5.8, 5.6], "height": [0.4, 0.6]},
+  {"kind": "Trail", "from": [46, -24], "to": [44, 2], "half": [5.6, 5.6], "height": [0.6, 0.7]}
+ ],
+ "pools":[
+  {"at": [-49, 64], "rx": 4.6, "rz": 3.4}
+ ],
+ "areas":[
+  {"name": "Camp", "at": [0, 0], "radius": 18, "label": [0, -9], "fog": [0.23, 0.18, 0.36], "fogStart": 36, "fogEnd": 82, "sun": [1, 0.84, 0.86], "sunlight": 0.8, "ambient": [1.02, 0.9, 1.0]},
+  {"name": "Blue Meadow", "at": [-31, 52], "radius": 24, "label": [-31, 48], "arena": true, "theme": "forest", "landmark": "gate", "fog": [0.14, 0.2, 0.38], "sun": [0.72, 0.86, 1], "sunlight": 0.92, "ambient": [0.84, 0.98, 1.16], "shaft": [0.62, 0.84, 1], "mote": [0.25, 0.65, 1]},
+  {"name": "Red Crystal Hollow", "at": [61, 32], "radius": 24, "label": [61, 28], "arena": true, "theme": "crystal", "landmark": "crystals", "fog": [0.22, 0.1, 0.19], "fogStart": 32, "fogEnd": 76, "sun": [1, 0.74, 0.84], "sunlight": 0.9, "ambient": [1.06, 0.8, 0.94], "shaft": [1, 0.52, 0.62], "mote": [1, 0.2, 0.2]},
+  {"name": "Old Battlefield", "at": [2, -46], "radius": 24, "label": [2, -50], "arena": true, "theme": "battle", "landmark": "colossus", "fog": [0.32, 0.27, 0.33], "fogEnd": 88, "sun": [1, 0.88, 0.7], "sunlight": 1.12, "ambient": [1.06, 0.94, 0.86], "shaft": [1, 0.82, 0.5], "mote": [1, 0.75, 0.35]}
+ ],
+ "light":{"name": "Before dawn", "angles": [33, 64], "sun": [0.97, 0.87, 1], "strength": 1.75, "sky": [0.25, 0.3, 0.52], "side": [0.2, 0.22, 0.4], "ground": [0.16, 0.16, 0.28], "fog": [0.27, 0.25, 0.4], "fogStart": 40, "fogEnd": 100, "turf": [0.55, 0.86, 0.86, 0.7], "soil": [0.62, 0.62, 0.8], "rock": [0.66, 0.56, 0.72]}
+}
